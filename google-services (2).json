@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1028998414937",
+    "project_id": "hamza-ko-batayen",
+    "storage_bucket": "hamza-ko-batayen.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1028998414937:android:a08f2522d72b4428b2e748",
+        "android_client_info": {
+          "package_name": "hamza.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBf4fAko8Inw7k46LiLn-yr82vd25BqAlY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

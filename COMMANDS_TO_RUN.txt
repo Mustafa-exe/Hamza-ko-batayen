@@ -1,0 +1,150 @@
+═══════════════════════════════════════════════════════════════════════════
+                    📋 COMMANDS TO RUN (Copy & Paste)
+═══════════════════════════════════════════════════════════════════════════
+
+⚠️  FIRST: Install Flutter SDK
+───────────────────────────────────────────────────────────────────────────
+Download from: https://docs.flutter.dev/get-started/install/windows
+Extract to: C:\flutter
+Add to PATH: C:\flutter\bin
+
+
+✅ AFTER FLUTTER IS INSTALLED
+───────────────────────────────────────────────────────────────────────────
+
+Open Command Prompt and copy-paste these commands one by one:
+
+
+1️⃣  Navigate to Project Folder
+───────────────────────────────────────────────────────────────────────────
+cd "C:\Users\2must\Downloads\Hamza ko batayen"
+
+
+2️⃣  Check Flutter Installation
+───────────────────────────────────────────────────────────────────────────
+flutter doctor
+
+
+3️⃣  Enable Web Support
+───────────────────────────────────────────────────────────────────────────
+flutter config --enable-web
+
+
+4️⃣  Get Dependencies
+───────────────────────────────────────────────────────────────────────────
+flutter pub get
+
+
+5️⃣  Run in Web Browser (Chrome)
+───────────────────────────────────────────────────────────────────────────
+flutter run -d chrome
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+🎯 ALL COMMANDS IN ONE GO (Copy All)
+───────────────────────────────────────────────────────────────────────────
+
+cd "C:\Users\2must\Downloads\Hamza ko batayen"
+flutter config --enable-web
+flutter pub get
+flutter run -d chrome
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+🖥️  ALTERNATIVE: Run on Windows Desktop
+───────────────────────────────────────────────────────────────────────────
+
+cd "C:\Users\2must\Downloads\Hamza ko batayen"
+flutter config --enable-windows-desktop
+flutter pub get
+flutter run -d windows
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+📱 BUILD APK FOR PHONE
+───────────────────────────────────────────────────────────────────────────
+
+cd "C:\Users\2must\Downloads\Hamza ko batayen"
+flutter clean
+flutter pub get
+flutter build apk --debug
+
+APK Location: build\app\outputs\flutter-apk\app-debug.apk
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+🔧 IF YOU GET ERRORS
+───────────────────────────────────────────────────────────────────────────
+
+Clean and Rebuild:
+──────────────────
+flutter clean
+flutter pub get
+flutter run -d chrome
+
+
+Check Setup:
+────────────
+flutter doctor -v
+
+
+Fix Dependencies:
+─────────────────
+flutter pub cache repair
+flutter pub get
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+💡 USEFUL COMMANDS
+───────────────────────────────────────────────────────────────────────────
+
+Check Flutter Version:
+flutter --version
+
+List Available Devices:
+flutter devices
+
+Hot Reload (while app is running):
+Press 'r' in terminal
+
+Hot Restart (while app is running):
+Press 'R' in terminal
+
+Quit App:
+Press 'q' in terminal
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+📖 WHAT EACH COMMAND DOES
+───────────────────────────────────────────────────────────────────────────
+
+flutter config --enable-web
+  → Enables web support for Flutter
+
+flutter pub get
+  → Downloads all required packages/dependencies
+
+flutter run -d chrome
+  → Runs the app in Chrome browser
+
+flutter build apk
+  → Builds Android APK file
+
+
+═══════════════════════════════════════════════════════════════════════════
+
+🎉 THAT'S IT!
+───────────────────────────────────────────────────────────────────────────
+
+Just copy and paste the commands above after installing Flutter!
+
+Your app will open in Chrome browser in 2-3 minutes!
+
+
+═══════════════════════════════════════════════════════════════════════════
